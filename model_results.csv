@@ -1,0 +1,5 @@
+Model,ROC-AUC,PR-AUC,Precision,Recall,F1,Precision@Top20%
+Baseline (recency rule),0.665,0.595,,,,0.617
+Logistic Regression,0.744,0.753,0.684,0.632,0.657,0.834
+Random Forest,0.733,0.744,0.693,0.568,0.625,0.832
+XGBoost,0.735,0.745,0.691,0.575,0.628,0.835
